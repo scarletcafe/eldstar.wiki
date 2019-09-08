@@ -2,7 +2,7 @@
 
 Extract the Eldstar zip file into a folder and launch `eldstar_server.exe` (Eldstar requires all files from this folder: do not try to launch the server from within the zip file, it **MUST** be extracted first.).
 
-The server cause Windows to ask you to give it networking permissions. This is so it can open the socket server that the emulator will communicate with: if you reject this permission, the server will be unable to receive any data.
+The server may cause Windows to ask you to give it networking permissions. This is so it can open the socket server that the emulator will communicate with: if you reject this permission, the server will be unable to receive any data.
 
 Once the server application launches, you should see a status screen with a camera mesh at the world origin:
 
