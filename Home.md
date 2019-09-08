@@ -37,12 +37,14 @@ The default BizHawk Lua interpreter (NLua) does not support loading dynamic libr
 To change the interpreter, go into `Config > Customize` and in `Advanced` switch to `Lua+LuaInterface`.
 
 ![Customize option in the Config menu](https://i.imgur.com/MqsCXf3.png)
-![Changing the interpreter to LuaInterface](<img src="https://i.imgur.com/ktq7Pdv.png"/>)
+![Changing the interpreter to LuaInterface](https://i.imgur.com/ktq7Pdv.png)
 
 Once the interface has been changed, you may need to restart BizHawk for the changes to take effect. Once the new interpreter is loaded, load up any compatible Paper Mario ROM (JP/US/EU) and then load `eldstar_client.lua` from the `client` folder:
 
 ![Open the Lua Console to open the script](https://i.imgur.com/cOmfQq8.png)
 ![Click on Open and select `eldstar_client.lua` to add it to the script list](https://i.imgur.com/Jxa35v9.png)
+
+**If you are getting `error loading module 'socket.core' from file '.\socket\core.dll'` you need to ensure you have changed your interpreter, restarted your BizHawk and are running EmuHawk 2.3 or newer, see [this issue](https://github.com/TASVideos/BizHawk/issues/1077)**
 
 If the script loads up without any errors, the client should have made successful connection to the server and will send it a world update every emulator frame:
 
