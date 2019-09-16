@@ -21,7 +21,7 @@ When this screen has loaded, Eldstar is ready to receive data from the client (s
 | Backspace                 | Close/go back in menu          |
 | F                         | Toggle solid/wireframe         |
 | O                         | Cycle color modes for geometry |
-| Tab                       | Toggle game camera tracking    |
+| Tab                       | Toggle game camera mirroring   |
 | C                         | Toggle frame dumping           |
 
 Holding Shift while using the movement keys will make the view move faster, and holding Control will make the view move slower for precise camera placement.
