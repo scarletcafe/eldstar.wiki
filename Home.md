@@ -15,6 +15,7 @@ When this screen has loaded, Eldstar is ready to receive data from the client (s
 | Middle click + move mouse | Pan view from perspective      |
 | Right click + move mouse  | Orbit view around origin       |
 | Arrow keys                | Move view laterally            |
+| I/J/K/L                   | Orbit with the keyboard        |
 | PageUp/PageDown           | Ascend/descend view            |
 | M                         | Open menu                      |
 | Enter/Return              | Select menu option             |
