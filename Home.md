@@ -33,9 +33,11 @@ Frames get dumped as PNGs in the `framedump/` folder: see README inside that fol
 
 The current only client implementation for Eldstar is for BizHawk. I recommend using BizHawk 2.3 or higher.
 
-The default BizHawk Lua interpreter (NLua) does not support loading dynamic libraries, but the client requires the `socket` module to run, so we must change the interpreter to use Eldstar.
+On old versions of BizHawk, the default Lua interpreter (NLua) does not support loading dynamic libraries, but the client requires the `socket` module to run, so in those versions we must change the interpreter to use Eldstar.
 
 To change the interpreter, go into `Config > Customize` and in `Advanced` switch to `Lua+LuaInterface`.
+
+(If you don't see this setting your version is probably too new for this to apply. I think anything >=2.9 should work without any changes).
 
 ![Customize option in the Config menu](https://i.imgur.com/MqsCXf3.png)
 ![Changing the interpreter to LuaInterface](https://i.imgur.com/ktq7Pdv.png)
